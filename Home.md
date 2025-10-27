@@ -14,7 +14,9 @@ kunnen er regendruppels getoond worden.
 Features:
 
 • De vliegtuigen vliegen over de kaart met een goede animatie en zonder stutter
+
 • De vliegtuigen geven een label bij klik.
+
 • De kaart is dynamisch. Dit betekent dat als het in Nederland donker is buiten, dat
 de kaart dit ook in het donker laat zien.
 
@@ -22,7 +24,9 @@ Cool to have:
 
 • De zon op laten komen met ray tracing effect, waardoor de zon op aarde schijnt
 alsof het echt is
+
 • AR experience om vanuit het vliegtuig naar de aarde te kijken en mee te vliegen.
+
 • Het vliegtuig een echte hoogte mee geven bij het opstijgen. Dus als de gebruiker
 een vliegtuig volgt, dat het vliegtuig op de goede hoogte vliegt en de gebruiker
 het vliegtuig van dichtbij in de lucht kan bekijken.
