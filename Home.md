@@ -10,11 +10,13 @@ Het tracken van vliegtuigen in real time gebeurt al door andere websites en apps
 Hierdoor wil ik de tracker advanced maken. Dit door er weer bij toe te voegen aan de
 kaart. Zo kan er bij veel bewolking, dichte wolken worden getoond op de kaart. Bij regen
 kunnen er regendruppels getoond worden.
+
 Features:
 • De vliegtuigen vliegen over de kaart met een goede animatie en zonder stutter
 • De vliegtuigen geven een label bij klik.
 • De kaart is dynamisch. Dit betekent dat als het in Nederland donker is buiten, dat
 de kaart dit ook in het donker laat zien.
+
 Cool to have:
 • De zon op laten komen met ray tracing effect, waardoor de zon op aarde schijnt
 alsof het echt is
