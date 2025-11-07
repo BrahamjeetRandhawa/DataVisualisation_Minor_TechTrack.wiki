@@ -1,10 +1,8 @@
 ## Home
-### [Project Tech Track](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki#project-tech-track)
-### [FlightMap](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki#flightmap)
 
 ## Concept
-### [Project Tech Track](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki#project-tech-track)
-### [FlightMap](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki#flightmap)
+### [✈️ Project Tech Track](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki#project-tech-track)
+### [🌍 FlightMap](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki#flightmap)
 
 ## Github standards
 ### [Github standards]()
