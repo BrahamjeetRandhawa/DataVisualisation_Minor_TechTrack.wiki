@@ -14,3 +14,4 @@
 ## Prototypen en uitwerken: codekwaliteit
 
 ## Vakkundig en onderzoeken ontwerpen
+### Wat zijn de verschillen tussen Svelte en React en welke is uiteindelijk fijner om te gebruiken?
