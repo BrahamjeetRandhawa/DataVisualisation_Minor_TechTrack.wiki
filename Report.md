@@ -14,4 +14,6 @@
 ## Prototypen en uitwerken: codekwaliteit
 
 ## Vakkundig en onderzoeken ontwerpen
-### Wat zijn de verschillen tussen Svelte en React en welke is uiteindelijk fijner om te gebruiken?
+### What are the differences between Svelte and React, and what is actually better to use?
+
+Wat zijn de verschillen tussen Svelte en React en welke is uiteindelijk fijner om te gebruiken?
