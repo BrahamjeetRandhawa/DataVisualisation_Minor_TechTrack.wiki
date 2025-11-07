@@ -1,4 +1,5 @@
 ## Home
+[Home](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki)
 
 ## Concept
 ### [✈️ Project Tech Track](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki#project-tech-track)
