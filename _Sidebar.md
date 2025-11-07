@@ -10,5 +10,8 @@
 ## API en Documentatie
 ### [API](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki/API-Documentation#api)
 
+## Report
+### [My journey report](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki/Report)
+
 ## Bronnen
-## [Bronnenlijst](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki/Bronnen)
+### [Bronnenlijst](https://github.com/BrahamjeetRandhawa/DataVisualisation_Minor_TechTrack/wiki/Bronnen)
