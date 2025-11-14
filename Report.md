@@ -6,10 +6,31 @@
 * I have chosen to use the OpenSkynetwork API, because this API gives me accurate flightdata and in real-time. The AviationStack API has its limitations due to the sign up to use the fligtdata. This gives me a limited number of tokens to test the API on my project. OpenSkynetwork however is free to use without any sign-up.
 
 ## Verbeelden en conceptualiseren
-* I have rendered a globe from d3 for the interace. With the globe on the webpage, there is not much of visual changes necessary to achieve a good visualisation. The globe will get all the atention on the screen, and the globe will be interactive to use by the client. For instance, when tapping on a flight on the map, it will show the flight status.
+* I have rendered a globe from d3 for the interface. With the globe on the webpage, there is not much of visual changes necessary to achieve a good visualization. The globe will get all the attention on the screen, and the globe will be interactive to use by the client. For instance, when tapping on a flight on the map, it will show the flight status.
+
+* In order to give the user the correct user experience, I have implemented some easy to use gestures within the webpage. I have implemented the zoom gesture to get a more detailed view in a certain area. In order to see the flights on the other side of the globe, I have added the function to drag the globe. With this drag the user can easily see where the planes are flying.
+
+The problem I have encountered using the drag function was its sensitivity. The sensitivity of the drag function can be changed accordingly, to achieve a certain drag behaviour. I had the problem that the drag function would be over sensitive in a zoomed area. Where the mouse and drag did not matched. 
+
+In order to fix this problem I have used the following code:
+<details>
+<summary>Sensitivity code</summary>
+
+`if (event.transform.k > 20) {
+            sensitivity = 0.01;
+        } else if (event.transform.k > 10) {
+            sensitivity = 0.20;
+        } else if (event.transform.k > 5) {
+            sensitivity = 0.22;
+        } else if (event.transform.k < 5) {
+            sensitivity = 0.25;
+        }`
+</details>
 
 ## Prototypen en uitwerken: data handling
 * I am using a server.js to fetch the data from the API. The reason for server.js is to clean the API and then send the rest of the information to the svelte page.
+
+* The data from the API is being processed in server.js and will be send to svelte tos how the flights location on the globe. The API call is happening every 2 minutes to maintain the amount of tokens per day for the API. In order to fix the flights spawning from point A to point B, I will implement an animation based on the location, speed and heading. This will be consistent and show the user the location more accurate, without fetching the API every second.
 
 ## Prototypen en uitwerken: codekwaliteit
 
