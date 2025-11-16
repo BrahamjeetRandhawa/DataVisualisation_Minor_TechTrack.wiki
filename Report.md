@@ -27,6 +27,8 @@ In order to fix this problem I have used the following code:
         }`
 </details>
 
+* In order to visualize the airplanes on the map, I have used an svg from an svg maker. Here I have made an airplane to show the airplanes on the map with the right visuals. To get a beter user experience, I have implemented the airplane headings and he airplane size accordingly. If the airplane is heading south then the airplanes nose will also face south. The size of the airplane svg is based on the real size of the airplane. 
+
 ## Prototypen en uitwerken: data handling
 * I am using a server.js to fetch the data from the API. The reason for server.js is to clean the API and then send the rest of the information to the svelte page.
 
