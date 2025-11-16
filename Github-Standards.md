@@ -1,12 +1,14 @@
 # Github Standards
 
-## Use of global typing:
+## Use of global standards:
 
 * camelCases
 
 * always closing a code snippet with ";"
 
-## Use of functions:
+* comments and documentation within the code to explain, what the code does and how it works.
 
-I am going to use "function()" instead of "=>".
+* Use of "function()" instead of "=>"
+
+
 
