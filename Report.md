@@ -34,7 +34,7 @@ In order to fix this problem I have used the following code:
 ## Prototypen en uitwerken: data handling
 * I am using a server.js to fetch the data from the API. The reason for server.js is to clean the API and then send the rest of the information to the svelte page.
 
-* The data from the API is being processed in server.js and will be send to svelte tos how the flights location on the globe. The API call is happening every 2 minutes to maintain the amount of tokens per day for the API. In order to fix the flights spawning from point A to point B, I will implement an animation based on the location, speed and heading. This will be consistent and show the user the location more accurate, without fetching the API every second.
+* The data from the API is being processed in server.js and will be send to svelte to show the flights location on the globe. The API call is happening every 2 minutes to maintain the amount of tokens per day for the API. In order to fix the flights spawning from point A to point B, I will implement an animation based on the location, speed and heading. This will be consistent and show the user the location more accurate, without fetching the API every second.
 
 ## Prototypen en uitwerken: codekwaliteit
 
