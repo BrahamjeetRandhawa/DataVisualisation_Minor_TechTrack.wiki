@@ -3,9 +3,22 @@
 * In this report I will evaluate my journey from scratch to a full form project. I will evaluate my growth within this project with competences.
 
 ## Oriënteren en begrijpen
-* I have chosen to use the OpenSkynetwork API, because this API gives me accurate flightdata and in real-time. The AviationStack API has its limitations due to the sign up to use the fligtdata. This gives me a limited number of tokens to test the API on my project. OpenSkynetwork however is free to use without any sign-up.
+* I chose to use the OpenSkynetwork API, because this API gives me accurate flightdata and in real-time. The AviationStack API has its limitations due to the sign up to use the fligtdata. This gives me a limited number of tokens to test the API on my project. OpenSkynetwork however is free to use without any sign-up.
 
 * The flightdata that I use will be rendered every 2 minutes, in order to preserver the token limit per day. To fix the lag issu that will occure when rendering with a time interval, I have implemented an animation that will stay up to data in between the interval. This animaton can be achieved by using the airplane horizontal speed and the heading of the airplane. With these informaton, the distance can be calculated.
+
+* A problem I have encountered using the API dataset was the token usage. Which was partially fixed by limiting the fetching time, which makes the API refresh every 2 minutes on the globe. In order to preserver more data without the constant fetching, I have implemnted the localStorage for the flights. The localStorage stores the latest API data and keeps it cached. The cached data can be used on the globe. The scenarios for localStorage would be when the tokens for the days have reached its limit. localStorage can also be used to make the fetch processing more efficient by storing the cache and giving the cached information for a longer time, instead of 2 minutes. This will further delay the token use of the API.
+
+* I have used AI in certain bits of my project. The biggest problem I was trying to fix was the performance issue with the globe and all the data. The zoom and drag would visually fail to correctly zoom or drag. It would hang at first and then do the action I was trying to do on the globe. This issue also had a big hit on the gpu and the battery of the laptop. The globe had to render 3D which makes sense to see a gpu spike when interacting. The problem with the globe was mostly optimization problems. For instance the drawing of each country on the screen was done by drawing them all one by one. This makes the globe drag slower, because every country has to redraw. This same problem was for the flights. The flights were given in very big chunks, which clutters the screen and also overloads the data on the screen. This has to change!
+
+To change this, I have encountered AI and was able to improve the globe by:
+
+* Removing the country-by-country drawing and make it one drawing to render
+
+* Remove unnecessary code, which gives a very small improvement for the render problem
+
+* Use a smaller surface to render the airplanes. Also use zoom in to render more airplanes on the screen, and zoom out to render less
+
 
 ## Verbeelden en conceptualiseren
 * I have rendered a globe from d3 for the interface. With the globe on the webpage, there is not much of visual changes necessary to achieve a good visualization. The globe will get all the attention on the screen, and the globe will be interactive to use by the client. For instance, when tapping on a flight on the map, it will show the flight status.
@@ -29,12 +42,12 @@ In order to fix this problem I have used the following code:
         }`
 </details>
 
-* In order to visualize the airplanes on the map, I have used an svg from an svg maker. Here I have made an airplane to show the airplanes on the map with the right visuals. To get a beter user experience, I have implemented the airplane headings and he airplane size accordingly. If the airplane is heading south then the airplanes nose will also face south. The size of the airplane svg is based on the real size of the airplane. 
+* In order to visualize the airplanes on the map, I have used a svg from a svg maker. Here I have made an airplane to show the airplanes on the map with the right visuals. To get a beter user experience, I have implemented the airplane headings and the airplane size accordingly. If the airplane is heading south, then the airplanes nose will also face south. The size of the airplane svg is based on the real size of the airplane. 
 
 ## Prototypen en uitwerken: data handling
-* I am using a server.js to fetch the data from the API. The reason for server.js is to clean the API and then send the rest of the information to the svelte page.
+* I am using server.js to parse the API data to the page. With this server.js the backend can complete its routing to the page without problems. The problem that could occur when connecting the API directly is a CORS problem. The CORS problem can occur due to the security of the browser, which does not want the API and frontend page on the same file.
 
-* The data from the API is being processed in server.js and will be send to svelte to show the flights location on the globe. The API call is happening every 2 minutes to maintain the amount of tokens per day for the API. In order to fix the flights spawning from point A to point B, I will implement an animation based on the location, speed and heading. This will be consistent and show the user the location more accurate, without fetching the API every second.
+* The data from the API is being processed in server.js and will be send to svelte to show the flights location on the globe. The API call is happening every 2 minutes to maintain the number of tokens per day for the API. In order to fix the flights spawning from point A to point B, I will implement an animation based on the location, speed and heading. This will be consistent and show the user the location more accurate, without fetching the API every second.
 
 ## Prototypen en uitwerken: codekwaliteit
 
