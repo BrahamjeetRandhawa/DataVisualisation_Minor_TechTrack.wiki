@@ -23,9 +23,8 @@ To change this, I have encountered AI and was able to improve the globe by:
 ## Verbeelden en conceptualiseren
 * I have rendered a globe from d3 for the interface. With the globe on the webpage, there is not much of visual changes necessary to achieve a good visualization. The globe will get all the attention on the screen, and the globe will be interactive to use by the client. For instance, when tapping on a flight on the map, it will show the flight status.
 
-![Globe without airplanes](
-<img width="3840" height="1910" alt="image" src="https://github.com/user-attachments/assets/66de65e0-5052-4398-976e-4f6de425d49a" />
-)
+![Globe without airplanes](Markdown/IMG/Bald_Globe.png)
+
 
 * In order to give the user the correct user experience, I have implemented some easy to use gestures within the webpage. I have implemented the zoom gesture to get a more detailed view in a certain area. In order to see the flights on the other side of the globe, I have added the function to drag the globe. With this drag the user can easily see where the planes are flying.
 
