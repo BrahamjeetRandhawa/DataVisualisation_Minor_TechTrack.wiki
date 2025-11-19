@@ -54,6 +54,10 @@ In order to fix this problem I have used the following code:
 
 ## Prototypen en uitwerken: codekwaliteit
 
+* In order to read the code correctly and to understand what is being coded within, I have made folders and files. These folders and files are useful to order each component of the webpage. I made a "Component" page to render the components that can be seen on the page. The components are made client side and will affect the UI.
+
+Other elements I have made adjustments to the API fetching and cleaning, and the css file connection with the other svelte components. With this I have multiple code files, that will export its code to one file. That one file will be rendered on the screen and can be shown to the user. 
+
 ## Vakkundig en onderzoeken ontwerpen
 ### What are the differences between Svelte and React, and what is actually better to use?
 ### When is one better than the other?
