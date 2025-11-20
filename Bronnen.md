@@ -6,6 +6,8 @@
 * [StackOverflow_ScaleExtent](https://stackoverflow.com/questions/38480680/d3-mousewheel-zoom-direction)
 * [localStorage usage](https://blog.logrocket.com/localstorage-javascript-complete-guide/)
 * [Countries on globe](https://github.com/topojson/world-atlas?tab=readme-ov-file)
+* [tooltip Usage](https://svelte.dev/playground/dd6754a2ad0547c5b1c1ea37c0293fef?version=5.43.12)
+* [Space Image](https://www.pexels.com/search/space/)
 
 ## SVG icons
 * [FlightSVG](https://www.svgrepo.com/svg/311598/flight-plane?edit=true)
