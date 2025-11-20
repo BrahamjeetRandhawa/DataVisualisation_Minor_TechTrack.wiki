@@ -52,6 +52,8 @@ In order to fix this problem I have used the following code:
 
 * The data from the API is being processed in server.js and will be send to svelte to show the flights location on the globe. The API call is happening every 2 minutes to maintain the number of tokens per day for the API. In order to fix the flights spawning from point A to point B, I will implement an animation based on the location, speed and heading. This will be consistent and show the user the location more accurate, without fetching the API every second.
 
+* I have implemented more UI elements for the user, in order to create a better visualization of the onscreen flights. I have implemented the hover effect with tooltip to clearly see which flight is which. With this I will further enhance the usability of tooltip by giving the click on a flight the right animation to open the card and to show even more information on the screen about the ongoing flight.
+
 ## Prototypen en uitwerken: codekwaliteit
 
 * In order to read the code correctly and to understand what is being coded within, I have made folders and files. These folders and files are useful to order each component of the webpage. I made a "Component" page to render the components that can be seen on the page. The components are made client side and will affect the UI.
