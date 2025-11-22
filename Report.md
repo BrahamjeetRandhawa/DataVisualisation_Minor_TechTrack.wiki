@@ -2,7 +2,7 @@
 
 * In this report I will evaluate my journey from scratch to a full form project. I will evaluate my growth within this project with competences.
 
-## Oriënteren en begrijpen
+## oriantation and understanding
 * I chose to use the OpenSkynetwork API, because this API gives me accurate flightdata and in real-time. The AviationStack API has its limitations due to the sign up to use the fligtdata. This gives me a limited number of tokens to test the API on my project. OpenSkynetwork however is free to use without any sign-up.
 
 * The flightdata that I use will be rendered every 2 minutes, in order to preserver the token limit per day. To fix the lag issu that will occure when rendering with a time interval, I have implemented an animation that will stay up to data in between the interval. This animaton can be achieved by using the airplane horizontal speed and the heading of the airplane. With these informaton, the distance can be calculated.
@@ -20,7 +20,7 @@ To change this, I have encountered AI and was able to improve the globe by:
 * Use a smaller surface to render the airplanes. Also use zoom in to render more airplanes on the screen, and zoom out to render less
 
 
-## Verbeelden en conceptualiseren
+## Imagine and conceptualize
 * I have rendered a globe from d3 for the interface. With the globe on the webpage, there is not much of visual changes necessary to achieve a good visualization. The globe will get all the attention on the screen, and the globe will be interactive to use by the client. For instance, when tapping on a flight on the map, it will show the flight status.
 
 ![Globe without airplanes](Markdown/IMG/Bald_Globe.png)
