@@ -8,7 +8,7 @@
 
 * comments and documentation within the code to explain, what the code does and how it works.
 
-* Use of "function()" instead of "=>"
+* Use of "=>" instead of "function()"
 
 * Always use error handlers to debug the error in the code
 
