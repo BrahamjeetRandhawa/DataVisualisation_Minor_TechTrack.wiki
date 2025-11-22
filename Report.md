@@ -49,6 +49,8 @@ In order to fix this problem I have used the following code:
 
 * To further enhance the use of the aircrafts, I have implemented the 'card-info' within the webpage. With the card on the screen, the user can see at a glance what the airplane is about. The stats include information like, flying speed, altitude, heading, callsign, location in [long, lat]. The card be seen upon selecting an airplane on the map. The airplanes on the map also give a hint, to let the user know of the interaction. The hint can be seen in a size difference when hovered over.
 
+* I also acquired the tooltip to give more subtle information to the user. With the use of tooltip, I have given the aircrafts on the screen information on hover. The information is the callsign. This can give user the idea of which aircraft is flying, without interacting with the aircraft. Espacially aircraft lovers can see it at glance.
+
 ## Prototypen en uitwerken: data handling
 * I am using server.js to parse the API data to the page. With this server.js the backend can complete its routing to the page without problems. The problem that could occur when connecting the API directly is a CORS problem. The CORS problem can occur due to the security of the browser, which does not want the API and frontend page on the same file.
 
