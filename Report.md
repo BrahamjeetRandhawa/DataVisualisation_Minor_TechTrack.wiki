@@ -47,6 +47,8 @@ In order to fix this problem I have used the following code:
 
 * In order to visualize the airplanes on the map, I have used a svg from a svg maker. Here I have made an airplane to show the airplanes on the map with the right visuals. To get a beter user experience, I have implemented the airplane headings and the airplane size accordingly. If the airplane is heading south, then the airplanes nose will also face south. The size of the airplane svg is based on the real size of the airplane. 
 
+* To further enhance the use of the aircrafts, I have implemented the 'card-info' within the webpage. With the card on the screen, the user can see at a glance what the airplane is about. The stats include information like, flying speed, altitude, heading, callsign, location in [long, lat]. The card be seen upon selecting an airplane on the map. The airplanes on the map also give a hint, to let the user know of the interaction. The hint can be seen in a size difference when hovered over.
+
 ## Prototypen en uitwerken: data handling
 * I am using server.js to parse the API data to the page. With this server.js the backend can complete its routing to the page without problems. The problem that could occur when connecting the API directly is a CORS problem. The CORS problem can occur due to the security of the browser, which does not want the API and frontend page on the same file.
 
