@@ -15,3 +15,12 @@
 ## Handige linkjes:
 
 * [Svelte globe](https://svelte.dev/playground/579ef1d1610e4a4dab0ad21d31482913?version=4.1.1)
+
+## React Vs Svelte
+* [React](https://react.dev/reference/react/useEffect)
+
+* [Svelte](https://svelte.dev/docs/kit/introduction)
+
+* [DEV Community](https://dev.to/joodi/stop-misusing-useeffect-in-react-1g5o)
+
+* [Builder](https://www.builder.io/blog/nextjs-react-server-components)
