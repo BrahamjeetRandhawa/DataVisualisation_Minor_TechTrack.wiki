@@ -17,14 +17,10 @@ To change this, I have encountered AI and was able to improve the globe by:
 
 * Remove unnecessary code, which gives a very small improvement for the render problem
 
-* Use a smaller surface to render the airplanes. Also use zoom in to render more airplanes on the screen, and zoom out to render less
-
-
 ## Imagine and conceptualize
 * I have rendered a globe from d3 for the interface. With the globe on the webpage, there is not much of visual changes necessary to achieve a good visualization. The globe will get all the attention on the screen, and the globe will be interactive to use by the client. For instance, when tapping on a flight on the map, it will show the flight status.
 
 ![Globe without airplanes](Markdown/IMG/Bald_Globe.png)
-
 
 * In order to give the user the correct user experience, I have implemented some easy to use gestures within the webpage. I have implemented the zoom gesture to get a more detailed view in a certain area. In order to see the flights on the other side of the globe, I have added the function to drag the globe. With this drag the user can easily see where the planes are flying.
 
@@ -53,6 +49,8 @@ In order to fix this problem I have used the following code:
 
 I am using the tooltip mainly to show the user subtle hints, which involves minimal but critical information. Information that can be overwelming is set aside. When the user interacts with the aircraft, the user can see the other data of that aircraft on a card.
 
+* To further enhance the user experience for the user, I have added animations to the interactions with the aircrafts. The flight-card now opens up from the tooltip, which gives the user a better experience in using the app. 
+
 ## Prototypen en uitwerken: data handling
 * I am using server.js to parse the API data to the page. With this server.js the backend can complete its routing to the page without problems. The problem that could occur when connecting the API directly is a CORS problem. The CORS problem can occur due to the security of the browser, which does not want the API and frontend page on the same file.
 
@@ -61,6 +59,8 @@ I am using the tooltip mainly to show the user subtle hints, which involves mini
 * I have implemented more UI elements for the user, in order to create a better visualization of the onscreen flights. I have implemented the hover effect with tooltip to clearly see which flight is which. With this I will further enhance the usability of tooltip by giving the click on a flight the right animation to open the card and to show even more information on the screen about the ongoing flight.
 
 * In order to create a good visual for the globe and its planes, I have used a stock space wallpaper for the back. With this wallpaper, the user further engages in the globe and understands better what the globe is.
+
+* 
 
 ## Prototypen en uitwerken: codekwaliteit
 
