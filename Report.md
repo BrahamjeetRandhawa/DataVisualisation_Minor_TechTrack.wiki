@@ -73,6 +73,53 @@ Other elements I have made adjustments to the API fetching and cleaning, and the
 ### When is one better than the other?
 * Efficient coding
 * Setup
-* The number of errors that can occur
+* Error count
 * Backend and front-end handling
 * Overall features
+
+#### Efficient coding
+
+This metric measures how much code is required to achieve a simple result (Boilerplate).
+
+React: React requires you to explicitly manage the lifecycle and rendering behavior. You often write more "boilerplate" code (wrapping functions in useCallback, managing dependency arrays in useEffect) to keep the app working.
+
+Svelte: Svelte optimizes for developer flexibility. It can 
+
+Verdict: Svelte is better. It requires less code to achieve the same functionality, which means fewer lines to read and maintain.
+
+#### Setup
+
+React: Setting up a basic React app is easy via Vite, but setting up a production-ready "Meta-framework" (like Next.js) involves a steep learning curve regarding "Client Components" vs. "Server Components."
+
+Svelte: Svelte defaults to SvelteKit. The setup is incredibly fast, and the folder-based routing is intuitive. It feels like a complete product out of the box.
+
+Verdict: Draw. Both use modern build tools (Vite), making the initial npm install process nearly identical.
+
+#### Possible error count
+
+React: Higher chance of getting "Stale Closures" and Dependency Array errors. Because React functions run every time a component renders, it is very easy for an intermediate developer to accidentally create infinite loops or performance bottlenecks by misusing useEffect.
+
+
+Svelte: Chance of getting error to "Reactivity Loss. For instance when assigning a name, without assigning a let to the name, the UI won't update. However, this is generally easier to debug than React's rendering lifecycle.
+
+Verdict: Svelte is better. Its "top-down" script execution is more aligned with how standard JavaScript works, leading to fewer logical errors for the developer.
+
+#### Backend and Front-end handling
+
+React: Offers React Server Components (RSC), allowing you to render components on the server for zero-bundle-size on the client. It is powerful but complex to master.
+
+Svelte (SvelteKit): Uses a +page.server.js pattern that is incredibly simple. It clearly separates "Backend logic" from "Frontend UI" within the same directory.
+
+Verdict: React is better for enterprise scale; Svelte is better for developer clarity. If you need complex caching and edge-network rendering, React wins. For standard apps, "SvelteKit" is much easier to use.
+
+#### Overall features
+
+React: A "Library." It does one thing (rendering) well. You must find external libraries for animations, global state, and styling. This creates "decision fatigue."
+
+Svelte: A "Framework." It includes scoped CSS, global state management (Stores), and a physics-based motion/transition engine built-in.
+
+Verdict: Svelte is better. You don't need to search for libraries; the essential tools are part of the core package.
+
+### Verdict
+
+If the goal is to demonstrate efficient, clean and user-friendly coding with a focus on the UI interaction, "Svelte" is the better choice. But if the goal is to demonstrate complex architectural planning and integration with heavy backend systems, then React is the better option.
