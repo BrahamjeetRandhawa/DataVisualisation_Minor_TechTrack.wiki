@@ -24,3 +24,7 @@
 * [DEV Community](https://dev.to/joodi/stop-misusing-useeffect-in-react-1g5o)
 
 * [Builder](https://www.builder.io/blog/nextjs-react-server-components)
+
+## AI usage
+
+* [Gemini API connection](https://gemini.google.com/share/94acf21e5b9a)
