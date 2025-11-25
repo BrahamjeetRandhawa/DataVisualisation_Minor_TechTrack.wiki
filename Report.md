@@ -71,7 +71,7 @@ I am using the tooltip mainly to show the user subtle hints, which involves mini
 
 Other elements I have made adjustments to, were the API fetching and cleaning, and the CSS file connection with other svelte components. With this I have multiple code files, that will export its code to one file. That one file will be rendered on the screen and can be shown to the user. 
 
-## Vakkundig en onderzoeken ontwerpen
+## Expert and investigative design
 ### What are the differences between Svelte and React, and what is actually better to use?
 ### When is one better than the other?
 * Efficient coding
