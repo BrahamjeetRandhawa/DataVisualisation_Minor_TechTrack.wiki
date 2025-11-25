@@ -64,10 +64,12 @@ I am using the tooltip mainly to show the user subtle hints, which involves mini
 
 * The main file that gives data and stores data is the +page.svelte. This file is able to give components information on for example a certain id or key that needs to be obtained. The changes that happens after data parsing will be send to the +svelte.page. This then will change the parts on the screen that has been affected.
 
+* I got into a problem where the api would not connect with vercel. In order to fix this for the project, I have made mockup data to provide as a fall safe on the globe. This way the globe always has flights to show.
+
 ## Prototypen en uitwerken: codekwaliteit
 * In order to read the code correctly and to understand what is being coded within, I have made folders and files. These folders and files are useful to order each component of the webpage. I made a "Component" page to render the components that can be seen on the page. The components are made client side and will affect the UI.
 
-Other elements I have made adjustments to the API fetching and cleaning, and the css file connection with the other svelte components. With this I have multiple code files, that will export its code to one file. That one file will be rendered on the screen and can be shown to the user. 
+Other elements I have made adjustments to, were the API fetching and cleaning, and the CSS file connection with other svelte components. With this I have multiple code files, that will export its code to one file. That one file will be rendered on the screen and can be shown to the user. 
 
 ## Vakkundig en onderzoeken ontwerpen
 ### What are the differences between Svelte and React, and what is actually better to use?
