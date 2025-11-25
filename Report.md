@@ -62,10 +62,9 @@ I am using the tooltip mainly to show the user subtle hints, which involves mini
 
 * In order to create a good visual for the globe and its planes, I have used a stock space wallpaper for the back. With this wallpaper, the user further engages in the globe and understands better what the globe is.
 
-* 
+* The main file that gives data and stores data is the +page.svelte. This file is able to give components information on for example a certain id or key that needs to be obtained. The changes that happens after data parsing will be send to the +svelte.page. This then will change the parts on the screen that has been affected.
 
 ## Prototypen en uitwerken: codekwaliteit
-
 * In order to read the code correctly and to understand what is being coded within, I have made folders and files. These folders and files are useful to order each component of the webpage. I made a "Component" page to render the components that can be seen on the page. The components are made client side and will affect the UI.
 
 Other elements I have made adjustments to the API fetching and cleaning, and the css file connection with the other svelte components. With this I have multiple code files, that will export its code to one file. That one file will be rendered on the screen and can be shown to the user. 
