@@ -30,3 +30,4 @@
 ## AI usage
 
 * [Gemini API connection](https://gemini.google.com/share/94acf21e5b9a)
+* [Gemini Performance](https://gemini.google.com/share/8539914819b6)
