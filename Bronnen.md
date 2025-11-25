@@ -1,4 +1,4 @@
-# Bronnenlijst
+# Sources
 
 
 * [Sitepoint](https://www.sitepoint.com/svelte-fetch-data/)
