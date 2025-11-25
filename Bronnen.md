@@ -12,6 +12,8 @@
 ## SVG icons
 * [FlightSVG](https://www.svgrepo.com/svg/311598/flight-plane?edit=true)
 
+* [FlightSVG-head](https://www.svgrepo.com/svg/480894/airplane?edit=true)
+
 ## Handige linkjes:
 
 * [Svelte globe](https://svelte.dev/playground/579ef1d1610e4a4dab0ad21d31482913?version=4.1.1)
