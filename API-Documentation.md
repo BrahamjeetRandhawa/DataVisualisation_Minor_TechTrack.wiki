@@ -21,11 +21,12 @@ Distance can be calculated by using a mathematical formula called 's=v*t'.
 </details>
 
 
-* [OpenSkynetwork](https://openskynetwork.github.io/opensky-api/rest.html#all-state-vectors)
+* [OpenSkynetwork](https://auth.opensky-network.org/auth/realms/opensky-network/protocol/openid-connect/token)
 
-## Weather
+In order to see the arrival and departure for each aircraft I needed to get another endpoint from Opensky. The endpoint was then made into a fetch function for the data. The then was parsed to the frontend to show the destinations. 
 
-* [Open-meteo](https://open-meteo.com)
+* [Arrival & Departure](https://opensky-network.org/api/flights/aircraft?icao24=${icao24}&begin=${begin}&end=${end})
+
 
 
 
