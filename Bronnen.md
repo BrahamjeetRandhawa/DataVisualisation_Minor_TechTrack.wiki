@@ -14,6 +14,8 @@
 
 * [FlightSVG-head](https://www.svgrepo.com/svg/480894/airplane?edit=true)
 
+* [location](https://www.svgrepo.com/svg/532533/location-arrow-alt?edit=true)
+
 ## Handige linkjes:
 
 * [Svelte globe](https://svelte.dev/playground/579ef1d1610e4a4dab0ad21d31482913?version=4.1.1)
